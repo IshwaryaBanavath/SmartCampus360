@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartCampus 360</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <h1>SmartCampus 360</h1>
+        <p>Intelligent College Management Platform</p>
+
+        <a href="/integrations" class="integration-link">
+            Cloud & CRM Integrations
+        </a>
+    </header>
+
+    <main>
+
+        <section class="dashboard">
+            <h2>Dashboard Overview</h2>
+
+            <div class="dashboard-cards">
+                <div class="card">
+                    <h3>Total Students</h3>
+                    <p id="totalStudents">0</p>
+                </div>
+
+                <div class="card">
+                    <h3>Average Attendance</h3>
+                    <p id="averageAttendance">0%</p>
+                </div>
+
+                <div class="card">
+                    <h3>Average Marks</h3>
+                    <p id="averageMarks">0</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="student-form">
+            <h2>Add New Student</h2>
+
+            <form id="studentForm">
+                <input type="text" id="name" placeholder="Student Name" required>
+
+                <input type="text" id="department" placeholder="Department" required>
+
+                <input type="number" id="year" placeholder="Year" min="1" max="5" required>
+
+                <input type="number" id="attendance" placeholder="Attendance (%)" min="0" max="100" required>
+
+                <input type="number" id="marks" placeholder="Marks" min="0" max="100" required>
+
+                <button type="submit">Add Student</button>
+            </form>
+        </section>
+
+        <section class="student-records">
+            <h2>Student Records</h2>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search student by name"
+            >
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Department</th>
+                            <th>Year</th>
+                            <th>Attendance</th>
+                            <th>Marks</th>
+                            <th>Prediction</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="studentTable">
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="project-technologies">
+            <h2>Technologies Used</h2>
+
+            <p>HTML | CSS | JavaScript | Python | Flask | MySQL</p>
+
+            <p>AWS S3 | Azure Blob Storage | Salesforce CRM | ServiceNow</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>SmartCampus 360 - Intelligent College Management Platform</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>

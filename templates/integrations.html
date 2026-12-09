@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartCampus 360 - Integrations</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <style>
+        .integration-container {
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+
+        .integration-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .integration-card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+        }
+
+        .integration-card h2 {
+            margin-top: 0;
+        }
+
+        .status {
+            color: #b7791f;
+            font-weight: bold;
+        }
+
+        .integration-card p {
+            line-height: 1.6;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="integration-container">
+        <a class="back-link" href="/">← Back to Dashboard</a>
+
+        <h1>SmartCampus 360 Integrations</h1>
+        <p>External service integration architecture</p>
+
+        <div class="integration-grid">
+
+            <div class="integration-card">
+                <h2>AWS S3</h2>
+                <p>Cloud storage for student documents and reports.</p>
+                <p class="status">Awaiting AWS credentials</p>
+            </div>
+
+            <div class="integration-card">
+                <h2>Azure Blob Storage</h2>
+                <p>Cloud storage for academic files and documents.</p>
+                <p class="status">Awaiting Azure credentials</p>
+            </div>
+
+            <div class="integration-card">
+                <h2>Salesforce CRM</h2>
+                <p>Student enquiry and communication management.</p>
+                <p class="status">Awaiting Salesforce credentials</p>
+            </div>
+
+            <div class="integration-card">
+                <h2>ServiceNow</h2>
+                <p>Student complaints and support ticket management.</p>
+                <p class="status">Awaiting ServiceNow credentials</p>
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>
